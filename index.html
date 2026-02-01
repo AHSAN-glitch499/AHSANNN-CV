@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahsan Abdullah | Full Stack Developer & Programmer</title>
+    <meta name="description" content="Portfolio of Ahsan Abdullah, a Full Stack Developer and Programmer specializing in high-performance web systems.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background: #050505; color: #fff; scroll-behavior: smooth; }
+        .logo-font { font-family: 'Syncopate', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.08); }
+        .red-glow { text-shadow: 0 0 15px rgba(255, 0, 0, 0.5); }
+        .btn-red { background: #ff0000; transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .btn-red:hover { box-shadow: 0 0 40px rgba(255,0,0,0.6); transform: scale(1.05); }
+    </style>
+</head>
+<body class="selection:bg-red-600">
+
+    <nav class="fixed top-0 w-full z-50 glass py-6 px-10 flex justify-between items-center border-b border-white/5">
+        <h1 class="logo-font text-lg tracking-tighter">AHSAN<span class="text-red-600">.ABDULLAH</span></h1>
+        <div class="hidden md:flex gap-8 text-[9px] font-black uppercase tracking-[0.4em] text-zinc-400">
+            <a href="#about" class="hover:text-white transition">Expertise</a>
+            <a href="#projects" class="hover:text-white transition">Masterworks</a>
+            <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <section class="h-screen flex flex-col justify-center px-10 md:px-32 relative overflow-hidden">
+        <div class="absolute top-1/4 -left-20 w-96 h-96 bg-red-600/10 rounded-full blur-[120px]"></div>
+        
+        <p class="text-red-600 font-bold tracking-[0.6em] uppercase mb-4 mono text-sm underline decoration-2 underline-offset-8">Available for Commission</p>
+        <h2 class="text-6xl md:text-9xl font-black italic uppercase leading-none tracking-tighter mb-4">
+            FULL STACK <br><span class="text-transparent" style="-webkit-text-stroke: 1px white;">DEVELOPER</span>
+        </h2>
+        <h3 class="logo-font text-2xl md:text-4xl text-zinc-500 tracking-widest">& PROGRAMMER</h3>
+        
+        <div class="mt-12 flex flex-wrap gap-6">
+            <a href="mailto:ahsanaabsullah444@gmail.com" class="btn-red px-12 py-5 rounded-full font-black uppercase text-xs tracking-widest shadow-lg">Secure a Project</a>
+            <div class="flex items-center gap-4 px-6 py-4 glass rounded-full">
+                <span class="text-red-600 mono text-xs">📞</span>
+                <span class="mono text-sm font-bold tracking-tighter">03222765089</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-10 md:px-32">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <div class="glass p-10 rounded-[2.5rem] border-t-4 border-red-600">
+                <h4 class="logo-font text-sm mb-6 text-zinc-500 tracking-widest">01 / FRONTEND</h4>
+                <p class="text-2xl font-black italic uppercase mb-4">Interface Architect</p>
+                <p class="text-zinc-500 text-sm leading-relaxed">Designing hyper-responsive, dark-themed ecosystems using Tailwind CSS and advanced UI logic.</p>
+            </div>
+            <div class="glass p-10 rounded-[2.5rem] border-t-4 border-white/20">
+                <h4 class="logo-font text-sm mb-6 text-zinc-500 tracking-widest">02 / BACKEND</h4>
+                <p class="text-2xl font-black italic uppercase mb-4">Logic Programmer</p>
+                <p class="text-zinc-500 text-sm leading-relaxed">Developing robust server-side algorithms, secure databases, and real-time API integrations.</p>
+            </div>
+            <div class="glass p-10 rounded-[2.5rem] border-t-4 border-zinc-800">
+                <h4 class="logo-font text-sm mb-6 text-zinc-500 tracking-widest">03 / FULL-STACK</h4>
+                <p class="text-2xl font-black italic uppercase mb-4">Systems Engineer</p>
+                <p class="text-zinc-500 text-sm leading-relaxed">End-to-end deployment of complex web applications like the Shadow Drive Fleet Engine.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-10 md:px-32 bg-zinc-950/50">
+        <div class="flex justify-between items-end mb-16">
+            <h3 class="logo-font text-4xl tracking-tighter">PROJECT<span class="text-red-600">_ONE</span></h3>
+            <p class="mono text-[10px] text-zinc-600 uppercase">Archive 2024-2026</p>
+        </div>
+        
+        <div class="glass rounded-[3rem] overflow-hidden group">
+            <div class="p-16 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h4 class="text-5xl font-black italic uppercase mb-6">Shadow Drive</h4>
+                    <p class="text-zinc-400 mb-8 text-lg">A revolutionary fleet management terminal with real-time market manipulation, live charts, and multi-tier admin authority.</p>
+                    <div class="flex gap-3">
+                        <span class="bg-red-600/10 text-red-600 px-4 py-1 rounded text-[10px] font-black uppercase">Active Engine</span>
+                        <span class="bg-white/5 text-zinc-400 px-4 py-1 rounded text-[10px] font-black uppercase">V6.0 Stability</span>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 aspect-video rounded-3xl flex items-center justify-center border border-white/5 group-hover:border-red-600/50 transition">
+                    <p class="logo-font text-2xl opacity-20">SYSTEM_LIVE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-32 px-10 md:px-32 text-center relative">
+        <h2 class="text-4xl md:text-7xl font-black italic uppercase mb-12">Let's Build the <span class="text-red-600">Future</span></h2>
+        
+        <div class="flex flex-col md:flex-row justify-center items-center gap-12 mb-20">
+            <div class="text-center">
+                <p class="text-[10px] font-black uppercase text-zinc-500 mb-2 tracking-[0.3em]">Direct Email</p>
+                <a href="mailto:ahsanaabsullah444@gmail.com" class="text-xl md:text-2xl font-black hover:text-red-600 transition">ahsanaabsullah444@gmail.com</a>
+            </div>
+            <div class="w-px h-12 bg-white/10 hidden md:block"></div>
+            <div class="text-center">
+                <p class="text-[10px] font-black uppercase text-zinc-500 mb-2 tracking-[0.3em]">Direct Line</p>
+                <a href="tel:03222765089" class="text-xl md:text-2xl font-black hover:text-red-600 transition">03222765089</a>
+            </div>
+        </div>
+
+        <p class="mono text-[8px] text-zinc-800 uppercase tracking-[0.5em]">Ahsan Abdullah // Lead Developer // Built for Performance</p>
+    </footer>
+
+</body>
+</html>
